@@ -1,30 +1,202 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mateusz Bieniek</title>
-    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
-    <link rel="stylesheet" href="https://unpkg.com/@picocss/pico@1.*/css/pico.min.css">
-    <link rel="stylesheet" href="styles.css">
-    <script src="https://kit.fontawesome.com/e0fb857b5b.js" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mateusz Bieniek — Radeczek 98</title>
+<meta name="description" content="Personal website of Mateusz Bieniek, a.k.a. Radeczek. IT, homelab, networks, Linux, automation and AI, served as a tiny retro operating system.">
+<meta name="theme-color" content="#008080">
+<meta property="og:title" content="Mateusz Bieniek — Radeczek 98">
+<meta property="og:description" content="IT, homelab, networks, Linux, automation and AI, served as a tiny retro operating system.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mateusz-bieniek.xyz/">
+<meta property="og:image" content="https://mateusz-bieniek.xyz/img/avatar.png">
+<link rel="canonical" href="https://mateusz-bieniek.xyz/">
+<link rel="icon" type="image/x-icon" href="img/favicon.ico">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
-    <main class="container">
-        <img class="profile-picture" src="img/radeczek.png">
-        <h1 class="imie">Mateusz Bieniek</h1>
-        <p class="opis">Hi 👋 I'm Mateusz, known on the Internet as Radeczek. I'm <span id="age"></span> years old teenager interested in computer science, mainly in managing and hosting game servers,
-            simple programming in Python and writing websites in HTML.</p>
-        
-        <div class="dsc">
-            <a style="padding-right: 15px;" href="https://discordapp.com/users/336814473392291840/" target="_blank"><i class="fa-brands fa-discord"></i></a>
-            <a style="padding-right: 15px;" href="https://github.com/radeczekuwu" target="_blank"><i class="fa-brands fa-github"></i></a>
-            <a style="padding-right: 15px;" href="https://www.instagram.com/radeczekuwu/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-            <a style="padding-right: 15px;" href="mailto:poczta@mateusz-bieniek.xyz"><i class="fa-regular fa-at"></i></a>
-            <a style="padding-right: 15px;" href="https://steamcommunity.com/id/radeczekuwu/" target="_blank"><i class="fa-brands fa-steam"></i></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-pc" viewBox="0 0 16 16"><path fill="#c0c0c0" stroke="#000" d="M2.5 1.5h11v9h-11zM1.5 12.5h13v2h-13z"/><path fill="#000080" d="M4 3h8v6H4z"/><path fill="#55ffff" d="M5 4h3v1H5z"/><path fill="#0a0" d="M11 13h2v1h-2z"/></symbol>
+<symbol id="i-folder" viewBox="0 0 16 16"><path fill="#ffd75e" stroke="#000" d="M1.5 3.5h5l1 2h7v8h-13z"/><path fill="#fff3b0" d="M2 6h12v1H2z"/></symbol>
+<symbol id="i-net" viewBox="0 0 16 16"><path fill="#c0c0c0" stroke="#000" d="M1.5 1.5h6v5h-6zM8.5 9.5h6v5h-6z"/><path fill="#000080" d="M3 3h3v2H3zM10 11h3v2h-3z"/><path fill="none" stroke="#000" d="M4.5 6.5v5.5h4"/><path fill="#0a0" d="M4 9h1v1H4z"/></symbol>
+<symbol id="i-term" viewBox="0 0 16 16"><path fill="#000" stroke="#c0c0c0" d="M1.5 2.5h13v11h-13z"/><path fill="#000080" d="M2 3h12v2H2z"/><path fill="none" stroke="#fff" d="M3.5 7.5l2 1.5-2 1.5M7 11.5h3"/></symbol>
+<symbol id="i-mail" viewBox="0 0 16 16"><path fill="#fff" stroke="#000" d="M1.5 3.5h13v9h-13z"/><path fill="none" stroke="#000" d="M1.5 3.5l6.5 5 6.5-5"/><path fill="#c00" d="M11 5h2v2h-2z"/></symbol>
+<symbol id="i-bin" viewBox="0 0 16 16"><path fill="#dfdfdf" stroke="#000" d="M3.5 4.5h9l-1 10h-7z"/><path fill="#c0c0c0" stroke="#000" d="M2.5 2.5h11v2h-11z"/><path stroke="#808080" d="M6.5 6v7M9.5 6v7"/></symbol>
+<symbol id="i-tasks" viewBox="0 0 16 16"><path fill="#000" stroke="#808080" d="M1.5 2.5h13v11h-13z"/><path fill="none" stroke="#3f6" d="M2.5 10.5l2-3 2 2 2-5 2 4 3-2"/></symbol>
+<symbol id="i-disp" viewBox="0 0 16 16"><path fill="#c0c0c0" stroke="#000" d="M1.5 2.5h13v9h-13z"/><path fill="#008080" d="M3 4h10v6H3z"/><path fill="#c0c0c0" stroke="#000" d="M5.5 13.5h5v1h-5z"/><path fill="#ffd75e" d="M4 5h3v2H4z"/></symbol>
+<symbol id="i-txt" viewBox="0 0 16 16"><path fill="#fff" stroke="#000" d="M3.5 1.5h6l3 3v10h-9z"/><path stroke="#000080" d="M5 6.5h6M5 8.5h6M5 10.5h4"/></symbol>
+<symbol id="i-off" viewBox="0 0 16 16"><path fill="#c0c0c0" stroke="#000" d="M2.5 2.5h11v11h-11z"/><path fill="none" stroke="#c00" stroke-width="2" d="M8 4v4M5 6v3h6V6"/></symbol>
+<symbol id="i-star" viewBox="0 0 16 16"><path fill="#000" d="M1 1h14v14H1z"/><path fill="#fff" d="M3 4h1v1H3zM11 3h2v2h-2zM7 8h1v1H7zM12 11h1v1h-1zM4 11h2v2H4z"/></symbol>
+<symbol id="i-cup" viewBox="0 0 16 16"><path fill="#e0a85a" stroke="#000" d="M3.5 5.5h8v2h2v4h-2l-1 3h-6z"/><path fill="#fff" d="M4 6h7v1H4z"/><path fill="#c0392b" d="M5 9h5v2H5z"/></symbol>
+<symbol id="i-warn" viewBox="0 0 16 16"><path fill="#ffd75e" stroke="#000" d="M8 1.5l6.5 12h-13z"/><path fill="#000" d="M7.5 6h1v4h-1zM7.5 11h1v1h-1z"/></symbol>
+<symbol id="i-snd" viewBox="0 0 16 16"><path fill="#000" d="M2 6h3l3-3v10l-3-3H2z"/><path class="wave" fill="none" stroke="#000" d="M10.5 6v4M12.5 4.5v7M14.5 3v10"/></symbol>
+</defs></svg>
+
+<div id="boot" class="full" hidden></div>
+<div id="splash" class="full" hidden>
+  <svg class="px" width="96" height="96"><use href="#i-cup"/></svg>
+  <h1>Radeczek<span>98</span></h1>
+  <div class="marq"><i></i></div>
+  <p>Brewing your desktop...</p>
+</div>
+
+<main id="desk">
+  <div id="icons"></div>
+
+  <section class="win out" data-id="about" data-title="System Properties" data-icon="pc" style="--x:120px;--y:36px;--w:470px">
+    <div class="wb pad">
+      <div class="tabs" role="tablist">
+        <button class="tab on" data-tab="gen">General</button>
+        <button class="tab" data-tab="bio">Readme</button>
+      </div>
+      <div class="sheet out">
+        <div data-pane="gen" class="sys">
+          <div class="pic well"><img src="img/avatar.png" width="128" height="128" alt="Mateusz drinking coffee from a paper cup"></div>
+          <dl class="sel-text">
+            <div><dt>System:</dt><dd>Radeczek 98, Second Edition</dd><dd>Build 2005.02</dd></div>
+            <div><dt>Registered to:</dt><dd><h1 style="font-size:15px">Mateusz Bieniek</h1></dd><dd>a.k.a. Radeczek</dd></div>
+            <div><dt>Computer:</dt><dd>IT by day, computer science student</dd><dd>Homelab after hours</dd><dd>Uptime: <span id="age">21</span> years</dd></div>
+          </dl>
         </div>
-    </main>
-    <script src="index.js"></script>
+        <div data-pane="bio" hidden class="sel-text" style="display:grid;gap:10px;line-height:1.55">
+          <p>Hi! I'm Mateusz, known on the Internet as Radeczek.</p>
+          <p>I work in IT and study computer science. After hours I tinker with my homelab, networks, Linux, automation and AI.</p>
+          <p>It all started with hosting game servers, a bit of Python and writing websites in HTML. This one is hand-written too: no frameworks, no trackers.</p>
+        </div>
+      </div>
+      <div class="acts" style="justify-content:flex-end;padding:10px 0 0"><button class="btn out" data-open="contact">Contact</button><button class="btn out" data-close>OK</button></div>
+    </div>
+  </section>
+
+  <section class="win out" data-id="tasks" data-title="Task Manager — What I do" data-icon="tasks" style="--x:210px;--y:90px;--w:430px" hidden>
+    <div class="menu"><span><u>F</u>ile</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+    <div class="wb">
+      <canvas id="graph" width="210" height="35" role="img" aria-label="CPU usage history graph"></canvas>
+      <div class="well" style="margin-top:3px;max-height:236px;overflow:auto"><table><thead><tr><th>Image name</th><th>Task</th><th style="text-align:right">CPU</th></tr></thead><tbody id="procs"></tbody></table></div>
+    </div>
+    <div class="bar"><span class="in">Processes: <span id="pcount">0</span></span><span class="in" id="cpuall">CPU usage: 0%</span><span class="in">Sleep: low</span></div>
+  </section>
+
+  <section class="win out" data-id="net" data-title="Network Neighborhood" data-icon="net" style="--x:300px;--y:60px;--w:480px" hidden>
+    <div class="menu"><span><u>F</u>ile</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+    <div class="wb well" style="padding:2px">
+      <svg id="netsvg" viewBox="0 0 460 250" font-family="Tahoma,Verdana,sans-serif" font-size="11" text-anchor="middle" role="img" aria-label="Animated map of a home network: internet, firewall, switch, servers, storage, Wi-Fi and smart home">
+        <g fill="none" stroke="#000" stroke-dasharray="3 2">
+          <path id="p0" d="M70 50H190"/><path id="p1" d="M230 50V120"/>
+          <path id="p2" d="M230 130H60V180"/><path id="p3" d="M230 130H175V180"/><path id="p4" d="M230 130H290V180"/><path id="p5" d="M230 130H400V180"/>
+        </g>
+        <g id="pk"></g>
+        <ellipse cx="50" cy="50" rx="38" ry="20" fill="#dbeeff" stroke="#000"/><text x="50" y="54">Internet</text>
+        <g fill="#c0c0c0" stroke="#000"><rect x="190" y="34" width="80" height="32"/><rect x="180" y="116" width="100" height="24"/>
+          <rect x="25" y="180" width="70" height="40"/><rect x="140" y="180" width="70" height="40"/><rect x="255" y="180" width="70" height="40"/><rect x="365" y="180" width="70" height="40"/></g>
+        <g fill="#33ff66" stroke="none"><rect class="led" x="196" y="39" width="4" height="4"/><rect class="led b" x="203" y="39" width="4" height="4"/>
+          <rect class="led c" x="188" y="121" width="4" height="4"/><rect class="led" x="195" y="121" width="4" height="4"/><rect class="led b" x="202" y="121" width="4" height="4"/><rect class="led c" x="209" y="121" width="4" height="4"/><rect class="led" x="216" y="121" width="4" height="4"/>
+          <rect class="led b" x="31" y="185" width="4" height="4"/><rect class="led" x="146" y="185" width="4" height="4"/><rect class="led c" x="261" y="185" width="4" height="4"/><rect class="led b" x="371" y="185" width="4" height="4"/></g>
+        <text x="230" y="58">Firewall</text><text x="238" y="136">Switch</text>
+        <text x="60" y="208">Servers</text><text x="175" y="208">Storage</text><text x="290" y="208">Wi-Fi</text><text x="400" y="208">Smart home</text>
+        <text x="230" y="240" fill="#808080">HOMELAB workgroup — details classified</text>
+      </svg>
+    </div>
+    <div class="bar"><span class="in" id="pkc">Packets: 0</span><span class="in">Link: up</span><span class="in">Coffee: flowing</span></div>
+  </section>
+
+  <section class="win out" data-id="term" data-title="Command Prompt" data-icon="term" style="--x:160px;--y:120px;--w:560px" hidden>
+    <div class="wb"><div id="term"><div id="tout"></div><form id="tform" autocomplete="off"><span id="tps">C:\&gt;</span><input id="tin" aria-label="Command" spellcheck="false" autocapitalize="off"></form></div></div>
+  </section>
+
+  <section class="win out" data-id="dial" data-title="Connecting to RADECZEK-NET" data-icon="mail" style="--x:260px;--y:150px;--w:330px" hidden>
+    <div class="wb pad" style="display:grid;gap:10px">
+      <div style="display:flex;gap:12px;align-items:center"><svg class="px" width="32" height="32"><use href="#i-net"/></svg><span id="dialst">Dialing...</span></div>
+      <div class="prog well"><i id="dialbar"></i></div>
+      <div class="acts" style="padding:0"><button class="btn out" data-close>Cancel</button></div>
+    </div>
+  </section>
+
+  <section class="win out" data-id="contact" data-title="Contact — Address Book" data-icon="mail" style="--x:280px;--y:100px;--w:360px" hidden>
+    <div class="wb well links">
+      <a href="https://github.com/radeczekuwu" target="_blank" rel="noopener"><svg class="px" width="24" height="24"><use href="#i-term"/></svg>GitHub<small>radeczekuwu</small></a>
+      <a href="https://discordapp.com/users/336814473392291840/" target="_blank" rel="noopener"><svg class="px" width="24" height="24"><use href="#i-net"/></svg>Discord<small>profile</small></a>
+      <a href="https://www.instagram.com/radeczekuwu/" target="_blank" rel="noopener"><svg class="px" width="24" height="24"><use href="#i-disp"/></svg>Instagram<small>radeczekuwu</small></a>
+      <a href="https://steamcommunity.com/id/radeczekuwu/" target="_blank" rel="noopener"><svg class="px" width="24" height="24"><use href="#i-star"/></svg>Steam<small>radeczekuwu</small></a>
+      <a href="#" id="maillink" class="sel-text"><svg class="px" width="24" height="24"><use href="#i-mail"/></svg>E-mail<small id="mailtxt">enable JavaScript</small></a>
+    </div>
+    <div class="bar"><span class="in">5 object(s)</span><span class="in">Connected at 56 000 bps</span></div>
+  </section>
+
+  <section class="win out" data-id="bin" data-title="Recycle Bin" data-icon="bin" style="--x:340px;--y:140px;--w:380px" hidden>
+    <div class="wb well files">
+      <button class="file" data-note="old"><svg class="px" width="32" height="32"><use href="#i-txt"/></svg><span>old_bio.txt</span></button>
+      <button class="file" data-note="pico"><svg class="px" width="32" height="32"><use href="#i-txt"/></svg><span>pico.min.css</span></button>
+      <button class="file" data-note="fa"><svg class="px" width="32" height="32"><use href="#i-txt"/></svg><span>fontawesome.js</span></button>
+      <button class="file" data-note="png"><svg class="px" width="32" height="32"><use href="#i-disp"/></svg><span>avatar_723kB.png</span></button>
+    </div>
+    <div class="bar"><span class="in">4 object(s)</span><button class="btn out" id="empty" style="padding:0 10px">Empty Recycle Bin</button></div>
+  </section>
+
+  <section class="win out" data-id="note" data-title="Notepad" data-icon="txt" style="--x:380px;--y:70px;--w:400px" hidden>
+    <div class="menu"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>H</u>elp</span></div>
+    <div class="wb well note sel-text" id="notetxt"></div>
+  </section>
+
+  <section class="win out" data-id="disp" data-title="Display Properties" data-icon="disp" style="--x:240px;--y:50px;--w:330px" hidden>
+    <div class="wb pad">
+      <div class="mon"><i id="monprev"></i></div><b></b>
+      <fieldset style="border:0;padding:0;margin:0"><legend style="padding:0 0 4px">Wallpaper:</legend>
+        <div class="well" style="padding:4px 8px" id="wps"></div></fieldset>
+      <hr>
+      <label class="opt"><input type="checkbox" id="o-crt"> CRT monitor (scanlines)</label>
+      <label class="opt"><input type="checkbox" id="o-flat"> Flat title bars (95 style)</label>
+      <label class="opt"><input type="checkbox" id="o-snd"> Sounds</label>
+      <div class="acts" style="justify-content:flex-end;padding:10px 0 0"><button class="btn out" data-close>OK</button></div>
+    </div>
+  </section>
+
+  <section class="win out" data-id="shut" data-title="Shut Down Radeczek 98" data-icon="off" style="--x:300px;--y:160px;--w:320px" hidden>
+    <div class="wb pad">
+      <div style="display:flex;gap:14px"><svg class="px" width="32" height="32"><use href="#i-off"/></svg>
+        <fieldset style="border:0;padding:0;margin:0"><legend style="padding:0 0 6px">What do you want the computer to do?</legend>
+          <label class="opt"><input type="radio" name="sd" value="saver" checked> Stand by (screensaver)</label>
+          <label class="opt"><input type="radio" name="sd" value="off"> Shut down</label>
+          <label class="opt"><input type="radio" name="sd" value="reboot"> Restart</label>
+          <label class="opt"><input type="radio" name="sd" value="bsod"> Restart in unsafe mode</label>
+        </fieldset></div>
+      <div class="acts" style="padding:12px 0 0"><button class="btn out" id="sdok">OK</button><button class="btn out" data-close>Cancel</button></div>
+    </div>
+  </section>
+
+  <section class="win out" data-id="msg" data-title="Radeczek 98" data-icon="warn" style="--x:330px;--y:190px;--w:320px" hidden>
+    <div class="wb"><div class="msg"><svg class="px" width="32" height="32"><use href="#i-warn"/></svg><p id="msgtxt"></p></div>
+      <div class="acts"><button class="btn out" data-close>OK</button></div></div>
+  </section>
+  <noscript><div class="out" style="position:absolute;right:12px;top:12px;max-width:260px;padding:12px">This site is a tiny fake operating system and needs JavaScript to boot. The short version: I'm Mateusz, I work in IT, study computer science and run a homelab. Find me on <a href="https://github.com/radeczekuwu">GitHub</a>.</div></noscript>
+</main>
+
+<div id="buddy">
+  <div id="tip" role="status"><span id="tiptxt"></span><button aria-label="Hide tip" id="tipx">×</button></div>
+  <button id="cup" aria-label="Coffee cup assistant, next tip"><svg class="px" width="56" height="70" viewBox="0 0 16 20"><path class="st" fill="#fff" d="M5 3h1v1H5zM6 2h1v1H6zM5 1h1v1H5z"/><path class="st b" fill="#fff" d="M9 3h1v1H9zM8 2h1v1H8zM9 1h1v1H9z"/><g transform="translate(0 4)"><path fill="#e0a85a" stroke="#000" d="M3.5 5.5h8v2h2v4h-2l-1 3h-6z"/><path fill="#fff" d="M4 6h7v1H4z"/><path fill="#000" d="M5 9h1v1H5zM9 9h1v1H9zM6 11h3v1H6z"/></g></svg></button>
+</div>
+
+<div id="menu" class="out" hidden>
+  <div class="side">Radeczek<span>98</span></div>
+  <div class="items" id="mitems"></div>
+</div>
+<footer id="bar" class="out">
+  <button id="start" class="out" aria-haspopup="true"><svg class="px" width="18" height="18"><use href="#i-cup"/></svg>Start</button>
+  <div id="tasks"></div>
+  <div id="tray" class="in"><button id="langbtn" aria-label="Language / Język">EN</button><button id="sndbtn" aria-label="Toggle sounds" aria-pressed="false"><svg class="px" width="16" height="16"><use href="#i-snd"/></svg></button><span id="clock">00:00</span></div>
+</footer>
+
+<div id="saver" class="full" hidden><canvas></canvas></div>
+<div id="bsod" class="full" hidden><div><h2>Radeczek 98</h2>
+<p>A fatal exception 0xC0FFEE has occurred at 0028:HOMELAB in VXD COFFEE(01). The current mug will be terminated.</p><br>
+<p>* Press any key to refill the mug.</p>
+<p>* Press CTRL+ALT+DEL again to lose absolutely nothing, because this is a website.</p><br>
+<p style="text-align:center">Press any key to continue _</p></div></div>
+<div id="off" class="full" hidden><p>It is now safe to close this tab.</p><button class="btn out" id="pwr" style="font-size:12px">Power on</button></div>
+<div id="crt" hidden></div>
+
+<script src="index.js?v=2" defer></script>
 </body>
 </html>
